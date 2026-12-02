@@ -46,9 +46,83 @@ class MainApp extends StatelessWidget {
       elevation: 30,
       
     ),
-  ),
-    );
-}
-       
 
+    //profile
+    body: Padding(
+    padding:EdgeInsets.symmetric(horizontal: 29 ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Center(
+          child: Column(
+            children: [
+              CircleAvatar(
+                radius: 55,
+                backgroundImage: AssetImage('assets/images/profile.jpg'),
+              ),
+              SizedBox(
+                height: 18,
+              ),
+              Text(
+                'FOUZA SHIRIN',
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              SizedBox(
+                height: 40,
+                width: 80,
+                child: Divider(
+                  thickness: 2,
+                  color: Colors.greenAccent,
+
+                ),
+              ),
+               Text(
+                'Intern at DEWROUTE',
+                style: TextStyle(
+                  fontSize: 19,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+               SizedBox(
+      height: 28,
+    ),
+    Text(
+      'ABOUT',
+      style: TextStyle(
+        fontSize: 18,
+        fontWeight: FontWeight.bold,
+      ),
+        textAlign: TextAlign.start,
+      ),
+    SizedBox(
+      height: 10,
+    ),
+  Text(
+  '''I am currently pursuing Software Engineering at DewRoute.I am at the beginning of my journey into the world of technology,
+exploring new concepts, learning new skills, and discovering my passion for development.I love creativity, designing, coding, and trying new things. I believe
+every small step brings me closer to something bigger.''',
+    ),
+            ],
+          
+          ),
+        ),
+        SizedBox(
+          height: 30,
+        ),
+        
+          ],
+        )
+      
+  
+    ),
+
+    ),
+   
+      );
+    
+  }
 }
+                  
