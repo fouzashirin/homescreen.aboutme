@@ -109,10 +109,30 @@ every small step brings me closer to something bigger.''',
           
           ),
         ),
-        SizedBox(
-          height: 30,
-        ),
-        
+        // SKILL SECTION
+// Skills - Simple
+const SizedBox(height: 20),
+const Align(
+  alignment: Alignment.centerLeft,
+  child: Text(
+    'My Skills',
+    style: TextStyle(
+      fontSize: 20,
+      fontWeight: FontWeight.bold,
+    ),
+  ),
+),
+const SizedBox(height: 10),
+const Wrap(
+  spacing: 10,
+  runSpacing: 10,
+  children: [
+    Chip(label: Text('c')),
+    Chip(label: Text('Html & Css')),
+    Chip(label: Text('Flutter')),
+    Chip(label: Text('Dart')),
+  ],
+),
           ],
         )
       
